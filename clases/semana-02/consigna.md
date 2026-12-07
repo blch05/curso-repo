@@ -17,7 +17,7 @@ Escribir **funciones puras tipadas** en TypeScript, modelar datos con `interface
 - **Tipos explícitos** en parámetros y valores de retorno de cada función (ej. `: Producto[]`, `: Producto | undefined`, `: number`, `: void`).
 - **Usar `const` por defecto** y `let` solo cuando el valor cambie (prohibido `var`). Usar siempre `===` / `!==`.
 - **Inmutabilidad:** ninguna función puede modificar el array `productos` ni los objetos originales. Al actualizar precios con `.map()`, clonar cada objeto con `{ ...p, precio: ... }`.
-- **Cero errores en VS Code:** recordá que Node.js LTS borra los tipos al ejecutar (*type stripping*). Antes de hacer commit, verificá que VS Code no muestre ningún subrayado rojo.
+- **Cero errores en VS Code:** recordá que Node.js LTS borra los tipos al ejecutar (*type stripping*). Antes de hacer commit, verificá que VS Code no muestre ningún subrayado rojo *(única excepción: si VS Code te marca `"node:fs"` por falta de `@types/node`, `node index.ts` corre igual; opcionalmente podés correr `npm init -y && npm i -D @types/node` **dentro** de tu carpeta `semana-02/` — `.gitignore` ya ignora `node_modules/`)*.
 
 ### Cómo ejecutar tu archivo desde la terminal
 Parate dentro de tu carpeta de entrega (asegurándote de que `datos.json` esté en esa misma carpeta) y corré `index.ts` con `node`:
