@@ -60,8 +60,10 @@ const listarProductosBajoStock = (lista: Producto[]): Producto[] => {
 }
 
 console.log("------- Filtrando por categoría -------\n");
-console.log(`Bebidas: ${filtrarPorCategoria(productos, "bebidas")}`);
-console.log(`Lácteos: ${filtrarPorCategoria(productos, "lacteos")}`);
+console.log("Bebidas:");
+console.log(filtrarPorCategoria(productos, "bebidas"));
+console.log("\nLácteos:");
+console.log(filtrarPorCategoria(productos, "lacteos"));
 
 
 console.log("\n------- Filtrando por Rango de precio -------\n");
