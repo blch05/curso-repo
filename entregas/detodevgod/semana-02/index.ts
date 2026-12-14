@@ -137,3 +137,32 @@ if (producto999) {
     "No existe producto con ID 999"
   );
 }
+const aumento =
+  actualizarPrecios(
+    productos,
+    10
+  );
+
+console.log(
+  "Precio original:",
+  productos[0].precio
+);
+
+console.log(
+  "Precio actualizado:",
+  aumento[0].precio
+);
+
+console.log(
+  "Valor inventario activo:",
+  valorInventarioActivo(
+    productos
+  )
+);
+
+console.log(
+  "Productos con bajo stock:",
+  obtenerBajoStock(
+    productos
+  ).length
+);
