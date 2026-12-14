@@ -94,3 +94,46 @@ console.log(
   "Productos cargados:",
   productos.length
 );
+console.log(
+  "Productos de almacen:",
+  filtrarPorCategoria(
+    productos,
+    "almacen"
+  ).length
+);
+
+console.log(
+  "Productos entre $1000 y $2500:",
+  filtrarPorRangoPrecio(
+    productos,
+    1000,
+    2500
+  ).length
+);
+
+const producto9 =
+  buscarPorId(
+    productos,
+    9
+  );
+
+if (producto9) {
+  console.log(
+    "ID 9:",
+    producto9.nombre
+  );
+}
+
+const producto999 =
+  buscarPorId(
+    productos,
+    999
+  );
+
+if (producto999) {
+  console.log(producto999.nombre);
+} else {
+  console.log(
+    "No existe producto con ID 999"
+  );
+}
